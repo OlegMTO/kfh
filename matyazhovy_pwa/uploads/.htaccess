@@ -1,0 +1,9 @@
+Options -Indexes
+<FilesMatch "\.(jpg|jpeg|png|gif|webp|mp4|webm|mp3|ogg|wav)$">
+    Order Allow,Deny
+    Allow from all
+</FilesMatch>
+<FilesMatch "\.(php|php5|phtml)$">
+    Order Deny,Allow
+    Deny from all
+</FilesMatch>
